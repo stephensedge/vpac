@@ -1,13 +1,26 @@
 ---
 # tasks file for ./roles/configure_system (Re-used from github.com/kwozyman/vpac)
+#- name: Configure bootloader
+#  ansible.builtin.import_role:
+#    name: linux-system-roles.bootloader    
+#
+#- name: Configure kernel settings
+#  ansible.builtin.import_role:
+#    name: linux-system-roles.kernel_settings#
+#
+#- name: Configure timesync
+#  ansible.builtin.import_role:
+#    name: linux-system-roles.timesync
+
+# tasks file for ./roles/configure_system (Re-used from github.com/kwozyman/vpac)
 - name: Configure bootloader
   ansible.builtin.import_role:
-    name: linux-system-roles.bootloader    
+    name: fedora.linux_system_roles.bootloader
 
 - name: Configure kernel settings
   ansible.builtin.import_role:
-    name: linux-system-roles.kernel_settings
+    name: fedora.linux_system_roles.kernel_settings
 
 - name: Configure timesync
   ansible.builtin.import_role:
-    name: linux-system-roles.timesync
+    name: fedora.linux_system_roles.timesync
