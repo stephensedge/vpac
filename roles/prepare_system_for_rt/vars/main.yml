@@ -1,8 +1,14 @@
 ---
 # vars file for ./roles/prepare_system_for_rt
-processbus_nic: ""
-
-tuned:
-  profile: ""
-  rt_cores: ""
-  
+#processbus_nic: ""
+#
+#tuned:
+#  profile: ""
+#  rt_cores: ""
+#
+# NOTE: processbus_nic, tuned.profile, and tuned.rt_cores must be provided
+# via inventory host_vars, playbook vars_files, or extra vars (-e).
+# Defaults are defined in defaults/main.yml.
+# Do NOT set them to empty strings here — role vars/main.yml has higher
+# precedence than defaults, inventory vars, and vars_files, which would
+# silently override the intended values.
